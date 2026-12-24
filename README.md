@@ -1,7 +1,9 @@
-# Santa's Funniest Excuse for the Wrong Gift
+# A Cat Secretly Running a Christmas Bakery
 
-Entry for the make.fun bounty "Santa's Funniest Excuse for the Wrong Gift".
+Entry for the make.fun bounty "A Cat Secretly Running a Christmas Bakery".
 
-> I left your gift at the wrong house because your chimney looked exactly like the one in the training video — my bad, the reindeer union is investigating.
+The entry image is `entry.webp` (an orange cat secretly running a Christmas bakery).
 
-The entry line is in `entry.txt`. Run `python3 main.py` to print it.
+![Cat Secretly Running a Christmas Bakery](entry.webp)
+
+Run `python3 main.py` to print the entry description.
