@@ -1,7 +1,7 @@
-# The Funniest One-Line Excuse Your Washing Machine Gave for Eating One Sock
+# Santa's Funniest Excuse for the Wrong Gift
 
-Entry for the make.fun bounty "The Funniest One-Line Excuse Your Washing Machine Gave for Eating One Sock".
+Entry for the make.fun bounty "Santa's Funniest Excuse for the Wrong Gift".
 
-> I didn't eat your sock; I dissolved it into the lint dimension and the dryer has been covering for me since March.
+> I left your gift at the wrong house because your chimney looked exactly like the one in the training video — my bad, the reindeer union is investigating.
 
 The entry line is in `entry.txt`. Run `python3 main.py` to print it.
